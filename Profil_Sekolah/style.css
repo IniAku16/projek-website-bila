@@ -1,0 +1,219 @@
+:root {
+  --primary-color: #4a90e2;
+  --secondary-color: #e94e77;
+  --text-color: #ffffff;
+  --background-color: #f4f4f4;
+  --header-background: #3b3b3b;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--background-color);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Topbar & Navbar */
+#topbar,
+.navbar {
+  background-color: var(--header-background);
+  color: var(--text-color);
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: var(--secondary-color);
+  border-radius: 5px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sosial Media & Login */
+.social-media a {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+  color: var(--secondary-color);
+}
+
+.social-media a i,
+.login a i {
+  font-size: 1.8rem;
+}
+
+/* Hero Section */
+.slider-item img {
+  object-fit: cover;
+  height: 90vh;
+  filter: brightness(50%);
+}
+
+.slider-item-content h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.slider-item-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Footer */
+footer {
+  background-color: var(--header-background);
+  color: var(--text-color);
+}
+
+/* Profil Sekolah */
+.profil-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #3b3b3b;
+  border-radius: 16px;
+  border: 1px solid #555;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.profil-container h1,
+.profil-container h2,
+.profil-container h3 {
+  color: #00d1ff;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.profil-container p,
+.profil-container li {
+  line-height: 1.7;
+  font-size: 16px;
+  color: #f1f1f1;
+}
+
+.profil-container section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #5e5e5e;
+}
+
+.hubungi-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #3b3b3b;
+  border-radius: 16px;
+  border: 1px solid #555;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+.hubungi-container section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #5e5e5e;
+}
+
+/* Map Container */
+.map-container {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+}
+
+/* Formulir Kontak */
+form label {
+  font-weight: 600;
+  color: black;
+}
+
+form input,
+form textarea {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+}
+
+form button {
+  background-color: var(--primary-color);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: var(--secondary-color);
+}
+
+.berita-container {
+    background-color: #2f2f2f;
+    padding: 60px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.berita-card {
+    background-color: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.berita-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.berita-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.berita-content {
+    padding: 20px;
+    color: #333;
+}
+
+.berita-content h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.berita-content p {
+    font-size: 15px;
+    color: #555;
+}
+
+.berita-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    background-color: #4a90e2;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.berita-btn:hover {
+    background-color: #e94e77;
+}
